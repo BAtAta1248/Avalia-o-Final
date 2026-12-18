@@ -1,0 +1,26 @@
+body { 
+    font-family: sans-serif; max-width: 700px; margin: 20px auto; 
+}
+form { 
+    display: flex; gap: 10px; flex-wrap: wrap; align-items: end; 
+}
+label {
+     display: flex; flex-direction: column; 
+}
+input { padding: 5px; 
+}
+
+#erros {
+    color: red; min-height: 20px; 
+}
+    
+ol {
+    padding-left: 20px; 
+}
+
+li {
+    margin: 8px 0; padding: 6px; border: 1px solid #ccc; 
+}
+dialog {
+    padding: 15px; border: 1px solid #999; 
+}

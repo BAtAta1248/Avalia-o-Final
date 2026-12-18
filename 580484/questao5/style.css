@@ -1,0 +1,27 @@
+#legenda {
+
+    margin-top: 1rem;
+
+}
+
+.legenda-item {
+
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.25rem;
+
+}
+
+.legenda-cor {
+
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 3px;
+
+}
+canvas{
+    width: 100%;
+    height: auto;
+}

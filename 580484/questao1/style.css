@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/*Atende ao requistito de se utilizar ao menos 03 cores personalizadas - iten e)*/
+:root {
+    --cor-primaria: #2c3e50;
+    --cor-secundaria: #a7edff;
+    --cor-tercearia: aliceblue;
+
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: var(--cor-primaria);
+}
+/*O display flex permite que seu filhos se alinhem de forma variavel com espaçamento igualitario devido ao space-between - iten a)*/
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-primaria);
+    flex-wrap: wrap;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+/*Após o evento hover o iten altera sua cor de fundo com base no transition - iten a)*/
+nav ul li a {
+    display: block;
+    color: var(--cor-primaria);
+    text-decoration: none;
+    padding: 0.5rem;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.2s;
+}
+
+
+nav ul li a:hover,
+nav ul li a:focus {
+    background-color: red;
+    color: white;
+}
+
+.titulo_section{
+    padding: 0.5rem;
+}
+
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    padding: 0.5rem;
+}
+
+.oficina {
+    position: relative;
+    background-color: var(--cor-tercearia);
+    border: 1px solid;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.oficina__titulo {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: var(--cor-primaria);
+}
+
+.oficina__descricao {
+    font-size: 0.9rem;
+    color: var(--cor-primaria);
+    line-height: 1.4;
+    margin-bottom: 0.5rem;
+}
+
+.oficina__vagas {
+    font-weight: bold;
+    color: var(--cor-primaria);
+}
+
+.oficina--esgotada {
+    opacity: 0.6;
+}
+
+.oficina--esgotada::after {
+    content: "Esgotada";
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: #c0392b;
+    color: var(--cor-tercearia);
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.formulario {
+    padding: 25px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+    background-color: var(--cor-tercearia);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+input,
+textarea {
+    width: 100%;   
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+textarea {
+    min-height: 30px;
+    resize: vertical;
+}
+
+select{
+    min-height: 30px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: rgb(125, 250, 130);
+    box-shadow: 0 0 5px rgb(125, 250, 130);
+}
+
+button {
+    padding: 10px 20px;
+    background-color: rgb(15, 125, 15);
+    color: var(--cor-tercearia);
+    border: 1px solid rgb(125, 250, 130);
+    border-radius: 70px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+button:hover:not(:disabled) {
+    opacity: 0.8;
+}
+
+button:disabled {
+    color: gray;
+    background-color: #e0e0e0;
+    border-color: #ccc;
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+footer{
+    background-color: var(--cor-secundaria);
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Tabela de Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <select id="criterio">
+    <option value="titulo">Título</option>
+    <option value="ano">Ano</option>
+    <option value="nota">Nota</option>
+  </select>
+
+  <!--altera a orden com base nas notas (crescente e decrescente) - iten a)-->
+  <label>
+    <input type="radio" name="sentido" value="crescente" checked> Crescente
+  </label>
+  
+  <label>
+    <input type="radio" name="sentido" value="decrescente"> Decrescente
+  </label>
+  
+  <!--select de gênero gerado dinamicamente e input de busca - iten d) -->
+  <select id="genero"></select>
+  <input type="search" id="busca" placeholder="Buscar título...">
+
+  <p id="estatisticas"></p>
+
+  <!--Resumo com jogos, média das notas e jogos mais antigos - iten e)-->
+  <p id="resumo"></p>
+
+  <table>
+
+    <thead>
+      <tr><th>Título</th><th>Ano</th><th>Gênero</th><th>Nota</th></tr>
+    </thead>
+
+    <tbody id="corpo-tabela"></tbody>
+
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>

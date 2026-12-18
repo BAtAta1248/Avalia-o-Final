@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Playlist de Estudos</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+</head>
+<body>
+
+  <h1>Playlist de Estudos</h1>
+
+  <!--Formulario com titulo, artista e duração - item a)-->
+  <form id="form-musica">
+    <label for="titulo">Título:
+      <input type="text" id="titulo">
+    </label>
+    <label for="artista">Artista:
+      <input type="text" id="artista">
+    </label>
+    <label for="duracao">Duração (mm:ss):
+      <input type="text" id="duracao" placeholder="03:45">
+    </label>
+    <button type="submit">Adicionar</button>
+  </form>
+
+  <p id="erros"></p>
+  <p id="total"></p>
+
+  <!--Lista para subir e ou descer uma musica da lista-->
+  <ol id="lista"></ol>
+
+  <button id="btn-limpar">Limpar playlist</button>
+
+  <!--Confirmar ação - iten e)-->
+  <dialog id="dialogo">
+    <p>Deseja realmente limpar a playlist?</p>
+    <button id="btn-cancelar">Cancelar</button>
+    <button id="btn-confirmar">Limpar</button>
+  </dialog>
+
+
+</body>
+</html>

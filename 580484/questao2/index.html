@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculo de Frequência</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+    <!--Form novalidate com dois campos para input conforme o solicitado no iten a)-->
+    <form id="formulario" novalidate>
+
+        <label for="carga">Digite a Carga Horária:</label>
+        <input type="number" id="carga" name="carga"
+               min="1" step="1"><br><br>
+
+        <label for="faltas">Digite o Número de Faltas:</label>
+        <input type="number" id="faltas" name="faltas"
+               min="0" step="1"><br><br>
+
+        <button type="submit">Calcular</button>
+
+        <br><br>
+
+        <label for="frequencia">Frequência:</label>
+        <output id="frequencia" for="carga faltas"></output>
+
+        <progress id="barra" max="100" value="0"></progress>
+
+        <p id="situacao"></p>
+        <p id="limite"></p>
+        <p id="mensagem"></p>
+
+    </form>
+
+</body>
+
+</html>

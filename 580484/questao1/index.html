@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Oficinas de Pixel Art</title>
+
+</head>
+<body>
+    <header>
+
+        <div class="menu">
+
+            <h1 id=NomeEvento >Oficina SMD</h1>
+
+            <nav>
+                
+                <ul>
+                    
+                    <!--03 itens em uma lista ordenada para as seções  da pagina - iten b)-->
+                    <li> <a href="#oficinas">Oficinas</a></li>
+                    <li> <a href="#inscricao">Inscrição</a></li>
+                    <li> <a href="#contato">Contato</a></li>
+
+                </ul>
+            
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!--Section segue o padrão BEM, acabei por não entender bem o padrão aplicado no enunciado formulei o padrão abaixo com base na definição do padrão NO medium.com iten c)-->
+        <section id="oficinas">
+
+            <h1 class="titulo_section">Nossas Oficinas!</h1>
+
+            <!--Cria 04 cartões com informações de oficinas distintas - iten b)-->
+            <div class="catalogo">
+
+                <article class="oficina oficina--esgotada">
+                    <h3 class="oficina__titulo">Formas e traços</h3>
+                    <p class="oficina__descricao">Transcreva formas do cotidiano em pixels, aprenda a ver as formas ao nosso redor de outro modo.</p>
+                    <p class="oficina__vagas">Vagas: 0</p>
+                </article>
+
+                <article class="oficina oficina--disponivel">
+                    <h3 class="oficina__titulo">Esboço e Prática</h3>
+                    <p class="oficina__descricao">Como experimentar, explorar e navegar no mundo pixelado.</p>
+                    <p class="oficina__vagas">Vagas: 10</p>
+                </article>
+
+                <article class="oficina oficina--disponivel">
+                    <h3 class="oficina__titulo">Ferramentas</h3>
+                    <p class="oficina__descricao">Explore ferramentas úteis e versáteis.</p>
+                    <p class="oficina__vagas">Vagas: 10</p>
+                </article>
+
+                <article class="oficina oficina--disponivel">
+                    <h3 class="oficina__titulo">História do pixel</h3>
+                    <p class="oficina__descricao">Navegue pela história dos pixel de forma interativa e imersiva.</p>
+                    <p class="oficina__vagas">Vagas: 10</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section id="inscricao">
+            
+            <h1 class="titulo_section">Se escreva!</h1>
+
+            <div class="formulario">
+                <form>
+                    <label for="nome">Nome:</label>
+                    <textarea id="nome" required></textarea>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" required>
+                    
+                    <select name="oficina--escolher" id="escolher">
+                        <option value="">Esboço e Prática</option>
+                        <option value="">Ferramentas</option>
+                        <option value="">História do Pixel</option>
+                    </select>
+
+                    <button type="submit" id="botao">Enviar</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="contato">
+            <footer>
+                <p>© 2026 por Paulo Vitor. Todos os direitos reservados. Nenhuma parte deste site pode ser reproduzida ou transmitida de qualquer forma ou por qualquer meio, incluindo fotocópia, gravação ou quaisquer sistemas de armazenamento e recuperação de informação, sem permissão por escrito do autor.</p>
+                <a href="mailto:paulovitormiranda199@gmail.com">Email support</a>   
+
+            </footer>
+        </section>
+
+    </main>
+
+
+    
+</body>
+
+</html>
